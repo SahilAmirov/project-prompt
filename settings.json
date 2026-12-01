@@ -26,7 +26,7 @@
     ".png", ".jpg", ".jpeg", ".gif", ".ico", ".bmp", ".tiff", ".webp",
     ".mp3", ".wav", ".mp4", ".avi", ".mov", ".mkv",
     ".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx",
-    ".db", ".sqlite", ".sqlite3", ".mdb", ".accdb",
+    ".mdb", ".accdb",
     ".min.js", ".min.css", ".map",
     ".log", ".bak", ".tmp", ".swp", ".swo", ".spec"
   ],
@@ -38,10 +38,10 @@
   ],
   "path_only_extensions": [
     ".sln", ".csproj", ".vbproj", ".fsproj",
-    ".svg",
+    ".svg", ".db", ".sqlite", ".sqlite3", 
     ".json", ".xml", ".yaml", ".yml", ".toml", ".ini",
     ".md", ".txt",
-    "LICENSE"
+    "LICENSE", ".csv"
   ],
   "path_only_filenames": [
     "README.md", "LICENSE", "LICENSE.txt", "CHANGELOG.md",
